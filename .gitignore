@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build output
+.next/
+**/.next/
+out/
+**/out/
+dist/
+
+# Logs & OS
+*.log
+.DS_Store
+
+# Env
+.env*.local
